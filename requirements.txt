@@ -1,0 +1,12 @@
+pandas
+rich
+click
+pytest
+sqlite-utils
+pyyaml
+fastapi
+uvicorn
+openpyxl
+requests
+ruff
+mypy

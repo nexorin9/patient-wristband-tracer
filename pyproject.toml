@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patient-wristband-tracer"
+version = "0.1.0"
+description = "患者腕带动线图谱追踪器 - 构建患者院内动线时序图谱，检测异常轨迹"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "pandas",
+    "rich",
+    "click",
+    "pytest",
+    "sqlite-utils",
+    "pyyaml",
+    "fastapi",
+    "uvicorn",
+    "openpyxl",
+    "requests",
+]
+
+[project.scripts]
+wrist-trace = "src.cli.main:cli"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = "test_*"
